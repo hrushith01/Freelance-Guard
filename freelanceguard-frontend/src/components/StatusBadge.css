@@ -1,0 +1,64 @@
+/* src/components/StatusBadge.css - Clean Status Badges */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+/* Draft */
+.status-badge.draft {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+/* Pending */
+.status-badge.pending {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+/* Active / In Progress */
+.status-badge.active,
+.status-badge.in-progress {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+/* Completed / Approved / Paid */
+.status-badge.completed,
+.status-badge.approved,
+.status-badge.paid {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+/* Submitted / Review */
+.status-badge.submitted,
+.status-badge.review {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+/* Changes Requested */
+.status-badge.changes-requested {
+  background: #ffedd5;
+  color: #ea580c;
+}
+
+/* Error / Cancelled */
+.status-badge.error,
+.status-badge.cancelled {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* Locked */
+.status-badge.locked {
+  background: #e0f2fe;
+  color: #0284c7;
+}
